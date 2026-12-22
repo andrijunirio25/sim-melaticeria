@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIM Arsip & Tata Usaha - SKh Melati Ceria</title>
+  <title>Dapodik SKh Melati Ceria Palangka Raya</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="logo.png">
   <style>
     * {
       box-sizing: border-box;
@@ -21,6 +23,7 @@
       width: 100vw;
       height: 100dvh;
       overflow: hidden;
+      -webkit-overflow-scrolling: touch;
     }
     .pembungkus iframe {
       position: absolute;
@@ -30,12 +33,11 @@
       height: calc(100dvh + 34px);
       border: none;
     }
-@media (max-width: 600px) {
-  .pembungkus iframe {
-    top: 0px;
-    height: 100dvh;
-  }
-}
+    @media (max-width: 600px) {
+      .pembungkus iframe {
+        top: 0px;
+        height: 100dvh;
+      }
     }
   </style>
 </head>
